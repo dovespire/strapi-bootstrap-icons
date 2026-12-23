@@ -15,6 +15,10 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://dovespire.com/products/bootstrap-icons">Website</a> · <a href="https://dovespire.com/docs/bootstrap-icons">Documentation</a>
+</p>
+
 Strapi Bootstrap Icons Plugin is a custom plugin for Strapi that allows to use [Bootstrap Icons](https://icons.getbootstrap.com/) for your content.
 
 ## ✅ Compatibility
