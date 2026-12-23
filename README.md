@@ -81,3 +81,5 @@ If you want to say **Thank You** and/or support the active development of `Strap
 ## 🧾 License
 
 This plugin is licensed under the MIT License. See the [LICENSE](https://github.com/dovespire/strapi-bootstrap-icons/blob/main/LICENSE) file for more information.
+
+This plugin is not affiliated with, endorsed by or sponsored by Strapi Solutions SAS or the Bootstrap team. Strapi is a trademark of Strapi Solutions SAS. Bootstrap is a trademark of its owner and is named only to say which icon set the plugin uses.
